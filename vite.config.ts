@@ -30,6 +30,7 @@ export default defineConfig({
         escalator: resolve(process.cwd(), 'escalator.html'),
         beijing: resolve(process.cwd(), 'beijing.html'),
         melody: resolve(process.cwd(), 'melody.html'),
+        musicAtlas: resolve(process.cwd(), 'music-atlas.html'),
         moonline: resolve(process.cwd(), 'moonline.html'),
         universe: resolve(process.cwd(), 'universe.html'),
         explorer: resolve(process.cwd(), 'explorer.html'),

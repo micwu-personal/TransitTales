@@ -152,6 +152,12 @@ In the **Studio**, choose a track and tap an empty piano-roll cell to write a no
 
 Playback uses Web Audio rather than native `.mid` support or Web MIDI. The cue canvas and backing audio share the audio output clock where available, with latency estimation otherwise; Bluetooth output delay and physical device variation can affect timing. Reduced-motion mode shows cues above their keys without the horizon flight.
 
+## Music Atlas / 循声而行
+
+Open `music-atlas.html` from the hub to follow musical traditions across places and eras. Use the timeline to travel, transfer at documented crossroads, listen to recordings, ask a scripted question, and play back a phrase using the on-screen or number keys. Stops visited, language and volume are saved locally. The game starts in Simplified Chinese unless a language was selected, supports English, and offers browser fullscreen where available.
+
+The map is schematic and has no political boundaries. Dialogue is dramatized, not quoted from historical people. Game motifs are original synthesized exercises; the Listen and Archive sections identify recordings, images and scores separately, with sources and rights information. Materials without verified permission to redistribute are linked rather than hosted. Add stops, translations and media credits in `src/music-atlas/catalog.ts`.
+
 ## Melody Train / 旋律列车
 
 Open `/melody.html`, or choose the musical departure in the concourse. **36 untimed, replayable missions** connect **edit a real score → listen → watch the train → revise** across Foundations, Rhythm, Harmony and Ensemble routes. Foundations introduce five-line staves, treble/bass/alto/tenor clefs, whole through sixteenth notes, dots/rests, meter, accidentals, keys and barline resets. Later missions add rhythmic echoes, syncopation, 3:2 triplets (including rests), dynamic contrasts, whole-score repeats, dyads, triads/inversions, arpeggios, canons, call-and-response and independent multi-clef ensembles. Repairs vary pitch, duration, silence, clef, harmony and expression; accidental challenges keep later naturals meaningfully related to earlier alterations. **Listen to the mission never automatically expands the target score** or reveals an answer-shaped railway; the optional hint remains available manually. Completion is saved and all missions are available immediately.
